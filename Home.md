@@ -1,5 +1,11 @@
 Welcome to the Things wiki!
 
+![DotsAndLinesTheme](https://github.com/user-attachments/assets/87f74fd3-8c96-49bb-8002-7f0343650724)
+
+
+---
+
+
 ![No White Theme Bkg](https://github.com/user-attachments/assets/0716e949-48bf-460e-9adf-7530eb107e36)
 
 
