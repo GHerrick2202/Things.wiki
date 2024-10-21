@@ -1,5 +1,10 @@
 Welcome to the Things wiki!
 
+![No White Theme Bkg](https://github.com/user-attachments/assets/0716e949-48bf-460e-9adf-7530eb107e36)
+
+
+---
+
 ![Updated Theme Bkg](https://github.com/user-attachments/assets/d095a429-5b05-4cbb-89f0-f127a205b1de)
 
 
