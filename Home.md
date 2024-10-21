@@ -1,4 +1,11 @@
-Welcome to the Things wiki!
+Placeholder for my Backgrounds!:
+
+---
+
+![Subtler Lines](https://github.com/user-attachments/assets/dcb5caff-6ab0-4c48-86cb-96c217832009)
+
+
+---
 
 ![DotsAndLinesTheme](https://github.com/user-attachments/assets/87f74fd3-8c96-49bb-8002-7f0343650724)
 
