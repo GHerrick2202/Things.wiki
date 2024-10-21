@@ -1,4 +1,11 @@
 Welcome to the Things wiki!
+
+![Updated Theme Bkg](https://github.com/user-attachments/assets/d095a429-5b05-4cbb-89f0-f127a205b1de)
+
+
+---
+
+
 ![Theme Background](https://github.com/user-attachments/assets/a6dd9754-cda1-406a-9db0-a120e5887813)
 ![Theme Background](https://github.com/user-attachments/assets/0902c0ad-e4a0-40e4-9a9d-bd421f8ddcee)
 ![Theme Background (1)](https://github.com/user-attachments/assets/5c6409f5-2fa6-41fb-93e2-9f02679e9c01)
