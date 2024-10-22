@@ -2,6 +2,11 @@ Placeholder for my Backgrounds!:
 
 ---
 
+![vertical](https://github.com/user-attachments/assets/65d97273-b6c6-4ceb-a49f-9a4287880dfc)
+
+
+---
+
 ![more light](https://github.com/user-attachments/assets/d0ac1c91-3a55-4be4-8726-4cfa2c58240e)
 
 
