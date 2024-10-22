@@ -2,6 +2,11 @@ Placeholder for my Backgrounds!:
 
 ---
 
+![more light](https://github.com/user-attachments/assets/d0ac1c91-3a55-4be4-8726-4cfa2c58240e)
+
+
+---
+
 ![New Lightmode](https://github.com/user-attachments/assets/b732467e-e435-4755-a21a-15d0953bd8c5)
 
 
