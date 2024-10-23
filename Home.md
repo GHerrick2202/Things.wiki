@@ -2,6 +2,11 @@ Placeholder for my Backgrounds!:
 
 ---
 
+![new gray and purp](https://github.com/user-attachments/assets/e0391944-3f08-43a3-820a-c17a71e65565)
+
+
+---
+
 ![vertical](https://github.com/user-attachments/assets/65d97273-b6c6-4ceb-a49f-9a4287880dfc)
 
 
