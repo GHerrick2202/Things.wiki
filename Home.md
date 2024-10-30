@@ -1,5 +1,10 @@
 Placeholder for my Backgrounds!:
 
+---
+
+![only right logo](https://github.com/user-attachments/assets/5c7bbcb3-bba1-46f1-bdba-75d069c3ea02)
+
+
 
 ---
 
