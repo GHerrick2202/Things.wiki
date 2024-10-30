@@ -1,6 +1,11 @@
 Placeholder for my Backgrounds!:
 
 ---
+
+![moved up](https://github.com/user-attachments/assets/6e7ea4d0-5c0d-48a5-b26b-f9aec604f519)
+
+
+---
 ![Dashboard Purple](https://github.com/user-attachments/assets/5e9ad3d5-3d09-49ab-9b73-705193f2c243)
 
 
